@@ -1,0 +1,9 @@
+@"
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+__pycache__/
+*.zip
+.DS_Store
+"@ | Out-File -FilePath .gitignore -Encoding utf8
